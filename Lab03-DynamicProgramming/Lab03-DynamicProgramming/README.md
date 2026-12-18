@@ -34,7 +34,7 @@ Here D <= 10 digits and S <= 81, so the work is constant compared with 10^9 step
 ## How to Compile and Run
 ```
 gcc digitsum.c -o digitsum
-./digitsum input1.txt          # Windows: digitsum.exe input1.txt
+./digitsum input1.txt          
 ./digitsum input2.txt
 ```
 If no file is given, the program tries `input.txt`, and if that is missing it reads from standard input.
