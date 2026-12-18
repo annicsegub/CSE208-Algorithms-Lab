@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-#define MAXD 11      /* up to 10 digits (10^9) */
-#define MAXS 82      /* digit sum 0..81 */
+#define MAXD 11      
+#define MAXS 82      
 
 long long dp[MAXD][MAXS];
 
